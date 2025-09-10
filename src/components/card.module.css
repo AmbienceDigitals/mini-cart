@@ -1,0 +1,27 @@
+.cardLayout {
+    width: 20vw ; 
+    background-color: lightgrey; 
+    padding: 10px; 
+    margin: 10px; 
+    border-radius: 5px;
+}
+
+.cardView {
+    display: flex; 
+    flex-direction: row; 
+    align-items: center; 
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    margin: 20px;
+    padding: 0;
+}
+
+
+@media screen and (max-width: 768px) {
+    .cardLayout {
+        width: 80vw;
+    }
+    
+}
